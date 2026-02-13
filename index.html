@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Bhavana Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<header>
+<h2><span class="dot"></span> Bhavana Burugupally / FRONTEND & FULLSTACK DEVELOPER</h2>
+
+<nav>
+<a class="active" onclick="showSection('home')">ABOUT ME</a>
+<a onclick="showSection('resume')">RESUME</a>
+<a onclick="showSection('projects')">PROJECTS</a>
+<a onclick="showSection('contact')">CONTACT</a>
+</nav>
+</header>
+
+<section id="home" class="hero page active">
+
+<!-- LEFT PROFILE CARD -->
+<div class="profile-card">
+
+<img src="profile.jpeg" class="profile-img">
+
+<h2>Bhavana<br>Burugupally</h2>
+
+<div class="line"></div>
+
+<p class="role">FRONTEND & FULLSTACK DEVELOPER</p>
+
+
+
+</div>
+
+<!-- RIGHT TEXT AREA -->
+<div class="intro">
+
+<h1>Hello</h1>
+
+<h3>Here's who I am & what I do</h3>
+
+<div class="buttons">
+<button class="blue" onclick="showSection('resume')">RESUME</button>
+<button class="outline" onclick="showSection('projects')">PROJECTS</button>
+</div>
+
+<p>
+Frontend and Full-Stack Developer with 3+ years experience building
+secure and scalable applications using React, Next.js, Spring Boot,
+MySQL and AWS. I specialize in responsive UI development, REST APIs,
+JWT authentication and performance optimization.
+</p>
+
+<p>
+Worked on enterprise banking platforms and healthcare systems,
+developing modern interfaces, microservices architecture and
+cloud-ready deployments following Agile practices.
+</p>
+
+</div>
+
+</section>
+
+<!-- RESUME PAGE -->
+<section id="resume" class="page" style="display:none; background:#d6ccc2; padding:120px 0;">
+
+<div style="max-width:1100px;margin:auto;">
+
+<h1 style="font-size:40px;font-weight:800;">
+<span class="dot"></span> Resume
+</h1>
+
+<h2 style="margin-top:60px;">Experience</h2>
+
+<!-- EXPERIENCE CARD -->
+<div class="resume-card">
+
+<div class="left">
+<h3 class="date">Sep 2024 – Present</h3>
+<p><b>Full Stack Developer – Citigroup</b></p>
+<p>Building secure banking platforms using React, Spring Boot and AWS.</p>
+</div>
+
+<div class="right">
+<h3 class="date">Aug 2022 – Dec 2023</h3>
+<p><b>Full Stack Developer – HCL Technologies</b></p>
+<p>Developed healthcare applications with responsive UI and APIs.</p>
+</div>
+
+</div>
+
+
+<h2 style="margin-top:80px;">Professional Skillset</h2>
+
+<div class="skill-box">
+
+<div>
+<p>■ React / Next.js</p>
+<p>■ JavaScript / TypeScript</p>
+<p>■ REST APIs</p>
+</div>
+
+<div>
+<p>■ Spring Boot</p>
+<p>■ MySQL</p>
+<p>■ AWS Cloud</p>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- PROJECTS PAGE -->
+<section id="projects" class="page" style="display:none; background:#d6ccc2; padding:120px 0;">
+
+<div class="projects-container">
+
+<h1><span class="dot"></span> Projects</h1>
+
+<!-- SHOWTIME PROJECT CARD -->
+<div class="project-card">
+
+<div class="project-left">
+
+<h2>ShowTime – Online Movie Ticket Booking System</h2>
+
+<p class="project-role">Frontend & Full-Stack Developer</p>
+
+<p>
+Developed a modern full-stack movie ticket booking platform using
+React, Next.js, Spring Boot and MySQL. Designed responsive UI screens,
+secure REST APIs and JWT authentication for booking workflows.
+</p>
+
+<p>
+Implemented scalable microservices architecture and cloud-ready
+deployment practices aligned with Agile development.
+</p>
+
+</div>
+
+<div class="project-right">
+
+<a href="https://github.com/bhavana2552/showtime_project" 
+   target="_blank" 
+   class="blue">VIEW PROJECT</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="page" style="padding:80px 140px;">
+
+<div class="contact-info">
+
+<h1 class="contact-title">Contact</h1>
+
+<p class="contact-line">
+<strong>Email:</strong>
+<a href="mailto:bhavanab.ys@gmail.com">bhavanab.ys@gmail.com</a>
+</p>
+
+<p class="contact-line">
+<strong>Phone:</strong>
+<a href="tel:+19894087798">+1 989-408-7798</a>
+</p>
+
+<p class="contact-line">
+<strong>LinkedIn:</strong>
+<a href="https://www.linkedin.com/in/bhavana-burugupally-b0576922b" target="_blank">
+linkedin.com/in/bhavana-burugupally-b0576922b
+</a>
+</p>
+
+</div>
+
+
+
+</section>
+
+
+
+</body>
+</html>
